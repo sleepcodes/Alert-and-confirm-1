@@ -1,0 +1,5 @@
+console.log("You can see how what options you typed below!!!");
+let alert1 = alert("Did you see this? If so, confirm it!!!");
+console.log(alert1);
+let confirm1 = confirm("Did you see the message???");
+console.log(confirm1);
